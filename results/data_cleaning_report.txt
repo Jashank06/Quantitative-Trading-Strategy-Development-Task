@@ -1,0 +1,13 @@
+============================================================
+DATA CLEANING REPORT
+============================================================
+
+Spot - Missing values: 0 → 0
+Spot - Rows after outlier removal: 20000 → 20000
+Futures - Missing values: 0 → 0
+Futures - Rows after cleaning: 20000 → 20000
+Options - Missing values: 0 → 0
+Options - Rows after cleaning: 200000 → 198128
+Merged dataset: 20000 rows with 53 columns
+
+============================================================

@@ -1,0 +1,2 @@
+Model,Train Accuracy,Test Accuracy,Test Precision,Test Recall,Test F1,Test ROC AUC
+XGBoost,0.9971544106634717,0.9984276729559748,0.0,0.0,0.0,

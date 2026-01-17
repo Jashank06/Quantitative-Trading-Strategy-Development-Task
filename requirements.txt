@@ -1,0 +1,35 @@
+# Data Processing
+pandas==2.1.4
+numpy==1.26.3
+yfinance==0.2.35
+
+# Options Greeks Calculation
+py_vollib==1.0.1
+scipy==1.11.4
+
+# Visualization
+matplotlib==3.8.2
+seaborn==0.13.1
+plotly==5.18.0
+
+# Machine Learning - Classical
+scikit-learn==1.4.0
+xgboost==2.0.3
+hmmlearn==0.3.2
+
+# Machine Learning - Deep Learning
+tensorflow==2.15.0
+keras==2.15.0
+
+# Jupyter
+jupyter==1.0.0
+notebook==7.0.6
+ipykernel==6.28.0
+
+# Utilities
+tqdm==4.66.1
+python-dateutil==2.8.2
+pytz==2023.3
+
+# Statistical Analysis
+statsmodels==0.14.1
